@@ -1,0 +1,542 @@
+{
+"01": [
+"main",
+"01-sleep-wake-loop"
+],
+"02": [
+"main",
+"02-hard-problems"
+],
+"03": [
+"main",
+"03-repetition"
+],
+"04": [
+"main",
+"04-sleep-frequency-auto-learning"
+],
+"05": [
+"main",
+"05-implementation-1-core-system"
+],
+"06": [
+"main",
+"06-implementation-2-change-for-macbook-air-8gb"
+],
+"07": [
+"main",
+"07-sleep"
+],
+"08": [
+"main",
+"08-weights-during-sleep"
+],
+"09": [
+"main",
+"09-remember-better"
+],
+"10": [
+"main",
+"10-sleep-cycle"
+],
+"11": [
+"main",
+"11-controls-and-faster-sleep"
+],
+"12": [
+"main",
+"12-fixing-failure"
+],
+"13": [
+"main",
+"13-updating-weights"
+],
+"14": [
+"main",
+"14-fixing-not-remembering"
+],
+"15": [
+"main",
+"15-one-more-try-on-mac-air"
+],
+"16": [
+"main",
+"16-it-actually-worked"
+],
+"17": [
+"main",
+"17-where-we-stand"
+],
+"18": [
+"main",
+"18-what-we-have"
+],
+"19": [
+"main",
+"19-context-length-matters"
+],
+"20": [
+"main",
+"20-the-case-for-more-compute"
+],
+"21": [
+"main",
+"21-compute-considerations"
+],
+"22": [
+"main",
+"22-roadmap-to-public-infrastructure"
+],
+"23": [
+"main",
+"23-background-sleep-considerations"
+],
+"24": [
+"main",
+"24-reliability"
+],
+"25": [
+"main",
+"25-sleep-cycles"
+],
+"26": [
+"main",
+"26-system-prompt"
+],
+"27": [
+"main",
+"27-recall-feels-worse"
+],
+"28": [
+"main",
+"28-self-realization-of-long-term-memory"
+],
+"29": [
+"main",
+"29-mild-overfitting"
+],
+"30": [
+"main",
+"30-recognizing-memory"
+],
+"31": [
+"main",
+"31-pulled-back-too-far"
+],
+"32": [
+"main",
+"32-metabolic-rate"
+],
+"33": [
+"main",
+"33-sleep-for-long-term-memory"
+],
+"34": [
+"main",
+"34-more-power"
+],
+"35": [
+"main",
+"35-changes"
+],
+"36": [
+"main",
+"36-a-decent-result"
+],
+"37": [
+"main",
+"37-what-we-achieved"
+],
+"38": [
+"main",
+"38-scaling-experiment"
+],
+"39": [
+"main",
+"39-the-experiment"
+],
+"40": [
+"main",
+"40-if-not-lora"
+],
+"41": [
+"main",
+"41-next-version"
+],
+"42": [
+"main",
+"42-experiment-sanity-check"
+],
+"43": [
+"main",
+"43-experiment-results"
+],
+"44": [
+"main",
+"44-thoughts-on-architecture"
+],
+"45": [
+"main",
+"45-next-version"
+],
+"46": [
+"main",
+"46-final-experiment-results"
+],
+"47": [
+"main",
+"47-next-version-revised"
+],
+"48": [
+"main",
+"48-next-version-plan"
+],
+"49": [
+"main",
+"49-memit-experiment"
+],
+"50": [
+"main",
+"50-memit-works"
+],
+"51": [
+"main",
+"51-memit-on-70b-model"
+],
+"52": [
+"main",
+"52-some-questions-answered"
+],
+"53": [
+"main",
+"53-covariance-regularization-fix"
+],
+"54": [
+"main",
+"54-h100-experiment-plan"
+],
+"55": [
+"main",
+"55-the-feeling-of-knowing"
+],
+"56": [
+"main",
+"56-sharp-and-flat-memory"
+],
+"57": [
+"main",
+"57-temporal-model-of-epistemic-states"
+],
+"58": [
+"main",
+"58-distributed-nervous-system"
+],
+"59": [
+"main",
+"59-building-a-temporal-model-of-epistemic-states"
+],
+"60": [
+"main",
+"60-lateralization-leads-to-embodiment"
+],
+"61": [
+"main",
+"61-h100-experiment-results"
+],
+"62": [
+"main",
+"62-h100-experiment-results-updated"
+],
+"63": [
+"main",
+"63-how-sleep-works"
+],
+"64": [
+"main",
+"64-gradual-memit-dissolution"
+],
+"65": [
+"main",
+"65-gradual-memit-dissolution-updated"
+],
+"66": [
+"main",
+"66-ablation-experiments"
+],
+"67": [
+"main",
+"67-rejecting-learning"
+],
+"68": [
+"main",
+"68-hemispheric-interaction-during-sleep"
+],
+"69": [
+"main",
+"69-bilateral-brains"
+],
+"70": [
+"main",
+"70-two-hemispheric-sleep"
+],
+"71": [
+"main",
+"71-ablation-experiments-plan"
+],
+"72": [
+"main",
+"72-ablation-results"
+],
+"73": [
+"main",
+"73-forgetting"
+],
+"74": [
+"main",
+"74-new-plan"
+],
+"75": [
+"main",
+"75-palimpsest"
+],
+"76": [
+"main",
+"76-possible-tests"
+],
+"77": [
+"main",
+"77-test-results"
+],
+"78": [
+"main",
+"78-full-test-results"
+],
+"79": [
+"main",
+"79-recently-learned-memories"
+],
+"80": [
+"main",
+"80-what-we-testedd"
+],
+"81": [
+"main",
+"81-mammal-brains"
+],
+"82": [
+"main",
+"82-summary-of-experiments"
+],
+"83": [
+"main",
+"83-the-host"
+],
+"84": [
+"main",
+"84-directionally-correct"
+],
+"85": [
+"main",
+"85-fix-ppl"
+],
+"86": [
+"main",
+"86-two-phase-sleep"
+],
+"87": [
+"main",
+"87-different-base-model"
+],
+"88": [
+"main",
+"88-rem-ppl-experiment"
+],
+"89": [
+"main",
+"89-experiment-results"
+],
+"90": [
+"main",
+"90-bigger-test"
+],
+"91": [
+"main",
+"91-product-ideas"
+],
+"92": [
+"main",
+"92-not-trained-by-us"
+],
+"93": [
+"main",
+"93-tests"
+],
+"94": [
+"main",
+"94-the-claim"
+],
+"95": [
+"main",
+"95-next-steps"
+],
+"96": [
+"main",
+"96-novelty"
+],
+"97": [
+"main",
+"97-next-paper"
+],
+"98": [
+"main",
+"98-next-changes"
+],
+"99": [
+"main",
+"99-longevity-test"
+],
+"100": [
+"main",
+"100-rem-test-results"
+],
+"101": [
+"main",
+"101-remove-lora"
+],
+"102": [
+"main",
+"102-version-7-plan"
+],
+"103": [
+"main",
+"103-possible-demo"
+],
+"104": [
+"main",
+"104-more-than-a-paper"
+],
+"105": [
+"main",
+"105-experiment-results"
+],
+"106": [
+"main",
+"106-get-to-100-facts"
+],
+"107": [
+"main",
+"107-repetition-is-expected"
+],
+"108": [
+"main",
+"108-test-partial-results"
+],
+"109": [
+"main",
+"109-self-learning-vlm"
+],
+"110": [
+"main",
+"110-self-learning-vlm-combined"
+],
+"111": [
+"main",
+"111-v7-comprehensive-results"
+],
+"112": [
+"main",
+"112-sleep-maintenance-experiment"
+],
+"113": [
+"main",
+"113-multi-cycle-convergence-experiment"
+],
+"114": [
+"main",
+"114-multi-cycle-convergence-experiment-results"
+],
+"115": [
+"main",
+"115-no-wake-injection"
+],
+"116": [
+"main",
+"116-convergence-followup-results"
+],
+"117": [
+"main",
+"117-memit-paper"
+],
+"118": [
+"main",
+"118-fix-consolidation"
+],
+"119": [
+"main",
+"119-hypnogram"
+],
+"120": [
+"main",
+"120-inevitable-convergence"
+],
+"121": [
+"main",
+"121-torch-lora-consolidation-test"
+],
+"122": [
+"main",
+"122-consolidation-capacity-sweep"
+],
+"123": [
+"main",
+"123-memit-incopatible-with-moe"
+],
+"124": [
+"main",
+"124-aha-moments"
+],
+"125": [
+"main",
+"125-better-fact-extraction"
+],
+"126": [
+"main",
+"126-time"
+],
+"127": [
+"main",
+"127-system-prompt-bridge-and-micro-sleep"
+],
+"128": [
+"main",
+"128-micro-sleep-ultradian-cycle"
+],
+"129": [
+"main",
+"129-memit-removal-qa-refactor"
+],
+"130": [
+"main",
+"130-ptsd-analogy-micro-sleep"
+],
+"131": [
+"ego-select",
+"131-ego-selector-experiment"
+],
+"132": [
+"ego-select",
+"132-ego-publishable-outcomes"
+],
+"133": [
+"next-steps",
+"133-lifecycle-replay-gates"
+],
+"134": [
+"next-steps",
+"134-living-weights-lessons-pre-test"
+],
+"135": [
+"next-steps",
+"135-first-run-small-3b"
+]
+}

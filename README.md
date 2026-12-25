@@ -6,6 +6,12 @@ During **wake**, facts are injected directly into model weights via [MEMIT](http
 
 Inspired by [Complementary Learning Systems](https://en.wikipedia.org/wiki/Complementary_learning_systems) theory from neuroscience: fast encoding during wake, protective consolidation during sleep. MEMIT is short-term memory; LoRA is long-term memory. Sleep is the transfer between them.
 
+## See it: What Stays
+
+[![What Stays, a Mac app about long-term memory](what-stays/images/title.jpg)](what-stays/)
+
+A 3D walkthrough and game about how memory lasts, in living things and in this model: what sleep does for a brain, what it does for the weights, what broke along the way, and the problems still open. For Macs with Apple silicon. [Download it](https://github.com/vbario/sleeping-llm/releases) or [read more](what-stays/).
+
 ## Key Results
 
 | Model | Facts | Recall | PPL Drift | Hardware |

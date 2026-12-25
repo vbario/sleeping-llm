@@ -1,0 +1,950 @@
+[
+ {
+  "id": "A01",
+  "verdict": "contested",
+  "say": "In 1953 the surgeon William Scoville removed parts of both medial temporal lobes of Henry Molaison (H.M.), then 27, to treat severe epilepsy. He lived with profound amnesia until his death on 2 December 2008, aged 82.",
+  "caveat": "Sources disagree on the exact day: the 1957 paper prints 1 September 1953, while later work from Corkin's group gives 25 August 1953.",
+  "cite": "Scoville & Milner (1957). Loss of recent memory after bilateral hippocampal lesions. Journal of Neurology, Neurosurgery & Psychiatry.",
+  "url": "https://doi.org/10.1136/jnnp.20.1.11",
+  "more": [
+   {
+    "cite": "Augustinack et al. (2014). H.M.'s contributions to neuroscience: a review and autopsy studies. Hippocampus.",
+    "url": "https://doi.org/10.1002/hipo.22354"
+   },
+   {
+    "cite": "Annese et al. (2014). Postmortem examination of patient H.M.'s brain based on histological sectioning and digital 3D reconstruction. Nature Communications.",
+    "url": "https://doi.org/10.1038/ncomms4122"
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "verdict": "ok",
+  "say": "H.M. once described his condition like this: \"Every day is alone in itself, whatever enjoyment I've had, and whatever sorrow I've had.\"",
+  "caveat": "The researchers report it as a remark he made on one occasion.",
+  "cite": "Milner, Corkin & Teuber (1968). Further analysis of the hippocampal amnesic syndrome: 14-year follow-up study of H.M. Neuropsychologia.",
+  "url": "https://doi.org/10.1016/0028-3932(68)90021-3",
+  "more": [
+   {
+    "cite": "Squire (2009). The legacy of patient H.M. for neuroscience. Neuron.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2649674"
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "verdict": "ok",
+  "say": "After H.M.'s death, a 3D reconstruction of his brain showed that a sizeable part of the posterior hippocampus was still there on both sides. Only a very small amount of entorhinal cortex, the main gateway into the hippocampus, could be found.",
+  "caveat": "The surviving tissue had lost most of its input and probably worked poorly, and the study also found a small frontal lesion and diffuse white-matter damage.",
+  "cite": "Annese et al. (2014). Postmortem examination of patient H.M.'s brain based on histological sectioning and digital 3D reconstruction. Nature Communications.",
+  "url": "https://doi.org/10.1038/ncomms4122",
+  "more": [
+   {
+    "cite": "Augustinack et al. (2014). H.M.'s contributions to neuroscience: a review and autopsy studies. Hippocampus.",
+    "url": "https://doi.org/10.1002/hipo.22354"
+   }
+  ]
+ },
+ {
+  "id": "A04",
+  "verdict": "ok",
+  "say": "Brenda Milner had H.M. trace a star that he could see only in a mirror, 30 trials spread over 3 days. His errors fell within and across days, yet at the end he had no idea he had ever done the task.",
+  "caveat": "This is a single patient, although later studies found the same kind of spared skill learning in other people with amnesia.",
+  "cite": "Milner, Squire & Kandel (1998). Cognitive neuroscience and the study of memory. Neuron.",
+  "url": "https://itb.biologie.hu-berlin.de/~kempter/Teaching/2003_SS_Seminar/Literature/milner98.pdf",
+  "more": [
+   {
+    "cite": "Corkin (2002). What's new with the amnesic patient H.M.? Nature Reviews Neuroscience.",
+    "url": "https://doi.org/10.1038/nrn726"
+   },
+   {
+    "cite": "Squire (2009). The legacy of patient H.M. for neuroscience. Neuron.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2649674"
+   }
+  ]
+ },
+ {
+  "id": "A05",
+  "verdict": "fixed",
+  "say": "H.M. could still repeat back six or seven digits, and he knew facts about his childhood, but Corkin found he could not recount a single event tied to a specific time and place. Over the years he picked up a few new facts, such as the floor plan of the house he moved to after surgery and some names of people who became famous later.",
+  "caveat": "The new knowledge was sparse: given first names as cues, he recalled 12 of 35 last names of people who became famous after his operation.",
+  "cite": "Corkin (2002). What's new with the amnesic patient H.M.? Nature Reviews Neuroscience.",
+  "url": "https://doi.org/10.1038/nrn726",
+  "more": [
+   {
+    "cite": "O'Kane, Kensinger & Corkin (2004). Evidence for semantic learning in profound amnesia: an investigation with patient H.M. Hippocampus.",
+    "url": "https://doi.org/10.1002/hipo.20005"
+   },
+   {
+    "cite": "Squire (2009). The legacy of patient H.M. for neuroscience. Neuron.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2649674"
+   }
+  ]
+ },
+ {
+  "id": "A06",
+  "verdict": "ok",
+  "say": "In 1949 Donald Hebb proposed that connections grow stronger when one neuron repeatedly helps to fire another. In 1973 Tim Bliss and Terje Lømo reported long-lasting strengthening of synapses in the dentate gyrus of anaesthetised rabbits, lasting from 30 minutes to 10 hours.",
+  "caveat": "The effect was produced by artificial electrical stimulation, and it appeared in 15 of 18 rabbits.",
+  "cite": "Bliss & Lømo (1973). Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path. Journal of Physiology.",
+  "url": "https://doi.org/10.1113/jphysiol.1973.sp010273",
+  "more": [
+   {
+    "cite": "Hebb (1949). The Organization of Behavior. Wiley (link: 2005 reprint).",
+    "url": "https://doi.org/10.4324/9781410612403"
+   }
+  ]
+ },
+ {
+  "id": "A07",
+  "verdict": "ok",
+  "say": "The NMDA receptor opens fully only when glutamate arrives while the receiving cell is already active, because that activity pushes a magnesium ion out of the channel. Calcium then flows in and, with the enzyme CaMKII, leads to stronger AMPA-receptor currents and a larger spine.",
+  "caveat": "The spine growth was shown in rodent hippocampal tissue with artificial glutamate release; it lasted in small spines but was brief in large ones.",
+  "cite": "Matsuzaki et al. (2004). Structural basis of long-term potentiation in single dendritic spines. Nature.",
+  "url": "https://doi.org/10.1038/nature02617",
+  "more": [
+   {
+    "cite": "Nowak et al. (1984). Magnesium gates glutamate-activated channels in mouse central neurones. Nature.",
+    "url": "https://doi.org/10.1038/307462a0"
+   },
+   {
+    "cite": "Mayer, Westbrook & Guthrie (1984). Voltage-dependent block by Mg2+ of NMDA responses in spinal cord neurones. Nature.",
+    "url": "https://doi.org/10.1038/309261a0"
+   }
+  ]
+ },
+ {
+  "id": "A08",
+  "verdict": "ok",
+  "say": "In cultured hippocampal neurons, a synapse grew stronger when the receiving cell fired within about 20 ms after the input, and weaker when it fired within about 20 ms before it.",
+  "caveat": "This is a dish result: at natural calcium levels single spike pairs did not follow this rule, and bursts or faster firing were needed.",
+  "cite": "Bi & Poo (1998). Synaptic modifications in cultured hippocampal neurons: dependence on spike timing, synaptic strength, and postsynaptic cell type. Journal of Neuroscience.",
+  "url": "https://doi.org/10.1523/JNEUROSCI.18-24-10464.1998",
+  "more": [
+   {
+    "cite": "Inglebert et al. (2020). Synaptic plasticity rules with physiological calcium levels. PNAS.",
+    "url": "https://doi.org/10.1073/pnas.2013663117"
+   }
+  ]
+ },
+ {
+  "id": "A09",
+  "verdict": "contested",
+  "say": "In hippocampal tissue, a weakly stimulated synapse can keep its gain if a strong stimulation elsewhere on the same neurons supplies the needed proteins; the synapse's 'tag' fades in less than three hours. In rats, exploring a new place within about an hour of weak training turned a short-lived memory into a lasting one.",
+  "caveat": "The human evidence is disputed: Dunsmoor et al. (2015) found such an effect, but four attempts to repeat it with the original analysis all failed.",
+  "cite": "Frey & Morris (1997). Synaptic tagging and long-term potentiation. Nature.",
+  "url": "https://doi.org/10.1038/385533a0",
+  "more": [
+   {
+    "cite": "Moncada & Viola (2007). Induction of long-term memory by exposure to novelty requires protein synthesis: evidence for a behavioral tagging. Journal of Neuroscience.",
+    "url": "https://doi.org/10.1523/JNEUROSCI.1083-07.2007"
+   },
+   {
+    "cite": "Moncada, Ballarini & Viola (2015). Behavioral tagging: a translation of the synaptic tagging and capture hypothesis. Neural Plasticity.",
+    "url": "https://doi.org/10.1155/2015/650780"
+   },
+   {
+    "cite": "Dunsmoor et al. (2015). Emotional learning selectively and retroactively strengthens memories for related events. Nature.",
+    "url": "https://doi.org/10.1038/nature14106"
+   },
+   {
+    "cite": "Kalbe & Schwabe (2022). On the search for a selective and retroactive strengthening of memory: Is there evidence for category-specific behavioral tagging? Journal of Experimental Psychology: General.",
+    "url": "https://doi.org/10.1037/xge0001075"
+   },
+   {
+    "cite": "Lambert et al. (2025). How the nature of weak learning and retention interval affects behavioral tagging of episodic memory. Journal of Experimental Psychology: General.",
+    "url": "https://doi.org/10.1037/xge0001803"
+   }
+  ]
+ },
+ {
+  "id": "A10",
+  "verdict": "ok",
+  "say": "In mice, switching on with light the hippocampal cells that had been active during fear learning was enough to make the animals freeze. Even when a drug that blocks protein synthesis had made the memory unreachable by normal cues, light on those cells still brought the response back.",
+  "caveat": "This is mouse work on fear memory, judged by freezing; it has not been shown in people.",
+  "cite": "Liu et al. (2012). Optogenetic stimulation of a hippocampal engram activates fear memory recall. Nature.",
+  "url": "https://doi.org/10.1038/nature11028",
+  "more": [
+   {
+    "cite": "Ryan et al. (2015). Engram cells retain memory under retrograde amnesia. Science.",
+    "url": "https://doi.org/10.1126/science.aaa5542"
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "verdict": "ok",
+  "say": "In living mice, spines in hippocampal area CA1 last about 1 to 2 weeks on average. In the mouse cortex most established spines are far more stable, and a small fraction of the new spines formed during learning can last for months.",
+  "caveat": "Lifetimes are model estimates from mice, and they depend on the imaging method; a later study found about 40% turnover within 4 days in the hippocampus.",
+  "cite": "Attardo, Fitzgerald & Schnitzer (2015). Impermanence of dendritic spines in live adult CA1 hippocampus. Nature.",
+  "url": "https://doi.org/10.1038/nature14467",
+  "more": [
+   {
+    "cite": "Yang, Pan & Gan (2009). Stably maintained dendritic spines are associated with lifelong memories. Nature.",
+    "url": "https://doi.org/10.1038/nature08577"
+   },
+   {
+    "cite": "Pfeiffer et al. (2018). Chronic 2P-STED imaging reveals high turnover of dendritic spines in the hippocampus in vivo. eLife.",
+    "url": "https://doi.org/10.7554/eLife.34700"
+   }
+  ]
+ },
+ {
+  "id": "A12",
+  "verdict": "ok",
+  "say": "In 1989 McCloskey and Cohen showed that simple neural networks can lose old knowledge abruptly when they are trained on something new. In 1995 McClelland, McNaughton and O'Reilly proposed that the brain avoids this with a fast-learning hippocampus and a slow-learning cortex that mixes new memories with old ones.",
+  "caveat": "The two-system idea is a theory built on computer models, supported by but not proven by brain data.",
+  "cite": "McClelland, McNaughton & O'Reilly (1995). Why there are complementary learning systems in the hippocampus and neocortex. Psychological Review.",
+  "url": "https://doi.org/10.1037/0033-295X.102.3.419",
+  "more": [
+   {
+    "cite": "McCloskey & Cohen (1989). Catastrophic interference in connectionist networks: the sequential learning problem. Psychology of Learning and Motivation.",
+    "url": "https://doi.org/10.1016/S0079-7421(08)60536-8"
+   },
+   {
+    "cite": "French (1999). Catastrophic forgetting in connectionist networks. Trends in Cognitive Sciences.",
+    "url": "https://doi.org/10.1016/S1364-6613(99)01294-2"
+   }
+  ]
+ },
+ {
+  "id": "A13",
+  "verdict": "fixed",
+  "say": "Only a few percent of the granule cells in a rat's dentate gyrus respond when it explores a place: about 2.5% in one study that counted a gene-activity marker. This sparse code may help to keep similar experiences apart.",
+  "caveat": "The number depends on the method (one recording study found 14% active, which its authors call an overestimate), and whether single neurons do pattern separation in humans is disputed.",
+  "cite": "Chawla et al. (2018). Behavior-driven Arc expression is reduced in all ventral hippocampal subfields compared to CA1, CA3, and dentate gyrus in rat dorsal hippocampus. Hippocampus.",
+  "url": "https://doi.org/10.1002/hipo.22820",
+  "more": [
+   {
+    "cite": "Diamantaki et al. (2016). Sparse activity of identified dentate granule cells during spatial exploration. eLife.",
+    "url": "https://doi.org/10.7554/eLife.20252"
+   },
+   {
+    "cite": "Bakker et al. (2008). Pattern separation in the human hippocampal CA3 and dentate gyrus. Science.",
+    "url": "https://doi.org/10.1126/science.1152882"
+   },
+   {
+    "cite": "Quian Quiroga (2020). No pattern separation in the human hippocampus. Trends in Cognitive Sciences.",
+    "url": "https://doi.org/10.1016/j.tics.2020.09.012"
+   },
+   {
+    "cite": "Suthana et al. (2021). Pattern separation in the human hippocampus: response to Quiroga. Trends in Cognitive Sciences.",
+    "url": "https://doi.org/10.1016/j.tics.2021.02.005"
+   }
+  ]
+ },
+ {
+  "id": "A14",
+  "verdict": "ok",
+  "say": "In mice, cells for a fear memory form in the prefrontal cortex on the day of learning, but at first natural cues do not wake them. By about day 12 to 13 they have matured and are needed for recall, while the matching hippocampal cells have fallen silent.",
+  "caveat": "This was shown for contextual fear in mice; the two-week timetable should not be applied to people.",
+  "cite": "Kitamura et al. (2017). Engrams and circuits crucial for systems consolidation of a memory. Science.",
+  "url": "https://doi.org/10.1126/science.aam6808"
+ },
+ {
+  "id": "A15",
+  "verdict": "contested",
+  "say": "The standard model says that memories gradually become independent of the hippocampus. Multiple trace theory (Nadel and Moscovitch, 1997) says that detailed memories of personal events always keep needing it.",
+  "caveat": "The debate is open: patient and imaging studies conflict, and newer accounts suggest memories are transformed or rebuilt over time.",
+  "cite": "Nadel & Moscovitch (1997). Memory consolidation, retrograde amnesia and the hippocampal complex. Current Opinion in Neurobiology.",
+  "url": "https://doi.org/10.1016/S0959-4388(97)80010-4",
+  "more": [
+   {
+    "cite": "Squire et al. (2015). Memory consolidation. Cold Spring Harbor Perspectives in Biology.",
+    "url": "https://doi.org/10.1101/cshperspect.a021766"
+   },
+   {
+    "cite": "Moscovitch et al. (2016). Episodic memory and beyond: the hippocampus and neocortex in transformation. Annual Review of Psychology.",
+    "url": "https://doi.org/10.1146/annurev-psych-113011-143733"
+   },
+   {
+    "cite": "Barry & Maguire (2019). Remote memory and the hippocampus: a constructive critique. Trends in Cognitive Sciences.",
+    "url": "https://doi.org/10.1016/j.tics.2018.11.005"
+   }
+  ]
+ },
+ {
+  "id": "A16",
+  "verdict": "fixed",
+  "say": "In rats, hippocampal cells that fired together during a run fire together again in later sleep (1994), and whole sequences return about 20 times faster (2002); replay also happens while the rat is awake, sometimes in reverse (2006). In people, single-neuron recordings show that cells for the people and things in a learned story become active again in deep sleep.",
+  "caveat": "In that study the cells did not replay the order of the story; a practised sequence has been seen replaying in sleep in the motor cortex of one man with paralysis.",
+  "cite": "Wilson & McNaughton (1994). Reactivation of hippocampal ensemble memories during sleep. Science.",
+  "url": "https://doi.org/10.1126/science.8036517",
+  "more": [
+   {
+    "cite": "Lee & Wilson (2002). Memory of sequential experience in the hippocampus during slow wave sleep. Neuron.",
+    "url": "https://doi.org/10.1016/S0896-6273(02)01096-6"
+   },
+   {
+    "cite": "Foster & Wilson (2006). Reverse replay of behavioural sequences in hippocampal place cells during the awake state. Nature.",
+    "url": "https://doi.org/10.1038/nature04587"
+   },
+   {
+    "cite": "Niediek et al. (2026). Episodic memory consolidation by reactivation of human concept neurons during sleep reflects contents, not sequence of events. Nature Communications.",
+    "url": "https://doi.org/10.1038/s41467-026-79544-z"
+   },
+   {
+    "cite": "Zhang, Fell & Axmacher (2018). Electrophysiological mechanisms of human memory consolidation. Nature Communications.",
+    "url": "https://doi.org/10.1038/s41467-018-06553-y"
+   },
+   {
+    "cite": "Rubin et al. (2022). Learned motor patterns are replayed in human motor cortex during sleep. Journal of Neuroscience.",
+    "url": "https://doi.org/10.1523/JNEUROSCI.2074-21.2022"
+   }
+  ]
+ },
+ {
+  "id": "A17",
+  "verdict": "fixed",
+  "say": "In deep sleep, slow waves (about 0.75 Hz) group sleep spindles (about 12-16 Hz), and spindles group hippocampal ripples (about 80-100 Hz in people, 110-200 Hz in rodents). In rats and mice, disturbing ripples or spindles harmed memory, and improving their timing helped it.",
+  "caveat": "The human recordings (epilepsy patients) show the nesting only; the cause-and-effect evidence is from rodents, and exact frequency limits differ between studies.",
+  "cite": "Staresina et al. (2015). Hierarchical nesting of slow oscillations, spindles and ripples in the human hippocampus during sleep. Nature Neuroscience.",
+  "url": "https://doi.org/10.1038/nn.4119",
+  "more": [
+   {
+    "cite": "Girardeau et al. (2009). Selective suppression of hippocampal ripples impairs spatial memory. Nature Neuroscience.",
+    "url": "https://doi.org/10.1038/nn.2384"
+   },
+   {
+    "cite": "Maingret et al. (2016). Hippocampo-cortical coupling mediates memory consolidation during sleep. Nature Neuroscience.",
+    "url": "https://doi.org/10.1038/nn.4304"
+   },
+   {
+    "cite": "Latchoumane et al. (2017). Thalamic spindles promote memory formation during sleep through triple phase-locking of cortical, thalamic, and hippocampal rhythms. Neuron.",
+    "url": "https://doi.org/10.1016/j.neuron.2017.06.025"
+   },
+   {
+    "cite": "Buzsáki (2015). Hippocampal sharp wave-ripple: a cognitive biomarker for episodic memory and planning. Hippocampus.",
+    "url": "https://doi.org/10.1002/hipo.22488"
+   }
+  ]
+ },
+ {
+  "id": "A18",
+  "verdict": "ok",
+  "say": "Spindles are timed less precisely to slow waves in older adults than in young adults, and people with more precise timing remembered more the next morning.",
+  "caveat": "The study compared 20 young with 32 older adults at one point in time, so it shows a link, not a cause; a 2025 meta-analysis of 23 studies supports the link to memory.",
+  "cite": "Helfrich et al. (2018). Old brains come uncoupled in sleep: slow wave-spindle synchrony, brain atrophy, and forgetting. Neuron.",
+  "url": "https://doi.org/10.1016/j.neuron.2017.11.020",
+  "more": [
+   {
+    "cite": "Ng, Noh & Spencer (2025). Bayesian meta-analysis reveals the mechanistic role of slow oscillation-spindle coupling in sleep-dependent memory consolidation. eLife.",
+    "url": "https://doi.org/10.7554/eLife.101992"
+   },
+   {
+    "cite": "Muehlroth et al. (2019). Precise slow oscillation-spindle coupling promotes memory consolidation in younger and older adults. Scientific Reports.",
+    "url": "https://doi.org/10.1038/s41598-018-36557-z"
+   }
+  ]
+ },
+ {
+  "id": "A19",
+  "verdict": "contested",
+  "say": "Replaying a smell or sound from learning during non-REM sleep can strengthen the linked memories; across 91 experiments the average benefit was small (g = 0.29). Playing soft clicks in time with slow waves reliably boosts those waves, but its effect on memory is uncertain.",
+  "caveat": "The 2013 slow-wave result did not replicate in a close double-blind repeat, and a 2021 meta-analysis found a small, non-significant average effect (g = 0.25, p = 0.07).",
+  "cite": "Rasch et al. (2007). Odor cues during slow-wave sleep prompt declarative memory consolidation. Science.",
+  "url": "https://doi.org/10.1126/science.1138581",
+  "more": [
+   {
+    "cite": "Rudoy et al. (2009). Strengthening individual memories by reactivating them during sleep. Science.",
+    "url": "https://doi.org/10.1126/science.1179013"
+   },
+   {
+    "cite": "Hu et al. (2020). Promoting memory consolidation during sleep: a meta-analysis of targeted memory reactivation. Psychological Bulletin.",
+    "url": "https://doi.org/10.1037/bul0000223"
+   },
+   {
+    "cite": "Ngo et al. (2013). Auditory closed-loop stimulation of the sleep slow oscillation enhances memory. Neuron.",
+    "url": "https://doi.org/10.1016/j.neuron.2013.03.006"
+   },
+   {
+    "cite": "Henin et al. (2019). Closed-loop acoustic stimulation enhances sleep oscillations but not memory performance. eNeuro.",
+    "url": "https://doi.org/10.1523/ENEURO.0306-19.2019"
+   },
+   {
+    "cite": "Wunderlin et al. (2021). Modulating overnight memory consolidation by acoustic stimulation during slow-wave sleep: a systematic review and meta-analysis. Sleep.",
+    "url": "https://doi.org/10.1093/sleep/zsaa296"
+   }
+  ]
+ },
+ {
+  "id": "A20",
+  "verdict": "contested",
+  "say": "Tononi and Cirelli propose that sleep scales synapses back down after a day of learning. In mouse cortex, the contact area between axon and spine was about 18% smaller after sleep than after wake, while the largest synapses were spared.",
+  "caveat": "The idea is debated: a 2021 study in young rats found that synaptic strength stayed stable across sleep and wake.",
+  "cite": "de Vivo et al. (2017). Ultrastructural evidence for synaptic scaling across the wake/sleep cycle. Science.",
+  "url": "https://doi.org/10.1126/science.aah5982",
+  "more": [
+   {
+    "cite": "Tononi & Cirelli (2003). Sleep and synaptic homeostasis: a hypothesis. Brain Research Bulletin.",
+    "url": "https://doi.org/10.1016/j.brainresbull.2003.09.004"
+   },
+   {
+    "cite": "Tononi & Cirelli (2014). Sleep and the price of plasticity. Neuron.",
+    "url": "https://doi.org/10.1016/j.neuron.2013.12.025"
+   },
+   {
+    "cite": "Cary & Turrigiano (2021). Stability of neocortical synapses across sleep and wake states during the critical period in rats. eLife.",
+    "url": "https://doi.org/10.7554/eLife.66304"
+   }
+  ]
+ },
+ {
+  "id": "A21",
+  "verdict": "contested",
+  "say": "People usually remember more after sleep than after the same time awake. A meta-analysis of 271 samples found a moderate benefit (g = 0.44), which shrank to a small one (g = 0.28) after correcting for selective reporting.",
+  "caveat": "A critical review argues the effects are smaller, more task-dependent and less lasting than once assumed, and some key findings failed to replicate.",
+  "cite": "Berres & Erdfelder (2021). The sleep benefit in episodic memory: an integrative review and a meta-analysis. Psychological Bulletin.",
+  "url": "https://doi.org/10.1037/bul0000350",
+  "more": [
+   {
+    "cite": "Cordi & Rasch (2021). How robust are sleep-mediated memory benefits? Current Opinion in Neurobiology.",
+    "url": "https://doi.org/10.1016/j.conb.2020.06.002"
+   },
+   {
+    "cite": "Bailes et al. (2020). Does sleep protect memories against interference? A failure to replicate. PLoS ONE.",
+    "url": "https://doi.org/10.1371/journal.pone.0220419"
+   }
+  ]
+ },
+ {
+  "id": "A22",
+  "verdict": "contested",
+  "say": "Even animals without a brain, such as the jellyfish Cassiopea and the tiny polyp Hydra, show a sleep-like state. No animal with long-term memory has been clearly shown to live without sleep.",
+  "caveat": "Researchers disagree: one 2008 review says some animals never meet the definition of sleep, another finds no clear case, and absence of evidence is not proof that all animals sleep.",
+  "cite": "Nath et al. (2017). The jellyfish Cassiopea exhibits a sleep-like state. Current Biology.",
+  "url": "https://doi.org/10.1016/j.cub.2017.08.014",
+  "more": [
+   {
+    "cite": "Kanaya et al. (2020). A sleep-like state in Hydra unravels conserved sleep mechanisms during the evolutionary development of the central nervous system. Science Advances.",
+    "url": "https://doi.org/10.1126/sciadv.abb9415"
+   },
+   {
+    "cite": "Cirelli & Tononi (2008). Is sleep essential? PLoS Biology.",
+    "url": "https://doi.org/10.1371/journal.pbio.0060216"
+   },
+   {
+    "cite": "Siegel (2008). Do all animals sleep? Trends in Neurosciences.",
+    "url": "https://doi.org/10.1016/j.tins.2008.02.001"
+   }
+  ]
+ },
+ {
+  "id": "A23",
+  "verdict": "contested",
+  "say": "REM sleep may contribute to memory, but its role in people is less clear than that of deep non-REM sleep. In mice, silencing the cells that drive the theta rhythm only during REM sleep after learning impaired memory of places and contexts.",
+  "caveat": "The causal evidence is from mice; human results are mixed, and in one 2025 nap study cueing emotional memories during REM sleep made them worse.",
+  "cite": "Boyce et al. (2016). Causal evidence for the role of REM sleep theta rhythm in contextual memory consolidation. Science.",
+  "url": "https://doi.org/10.1126/science.aad5252",
+  "more": [
+   {
+    "cite": "Yuksel et al. (2025). Both slow wave and rapid eye movement sleep contribute to emotional memory consolidation. Communications Biology.",
+    "url": "https://doi.org/10.1038/s42003-025-07868-5"
+   },
+   {
+    "cite": "Siegel (2001). The REM sleep-memory consolidation hypothesis. Science.",
+    "url": "https://doi.org/10.1126/science.1063049"
+   },
+   {
+    "cite": "Crowley et al. (2024). A systematic and meta-analytic review of the impact of sleep restriction on memory formation. Neuroscience and Biobehavioral Reviews.",
+    "url": "https://doi.org/10.1016/j.neubiorev.2024.105929"
+   }
+  ]
+ },
+ {
+  "id": "B01",
+  "verdict": "ok",
+  "say": "Ebbinghaus (1885) measured how much relearning time he saved: 58% after about 20 minutes, 44% after 1 hour, 36% after 9 hours, 34% after 1 day, 28% after 2 days, 25% after 6 days and 21% after 31 days. A 2015 replication found a similar curve (47%, 37%, 28%, 32%, 23%, 17% and 4%).",
+  "caveat": "One person learning nonsense syllables, and savings in relearning is not the percentage remembered; the replication, also one person, fell much lower at 31 days (4%).",
+  "cite": "Murre JMJ, Dros J (2015). Replication and Analysis of Ebbinghaus' Forgetting Curve. PLOS ONE 10, e0120644.",
+  "url": "https://doi.org/10.1371/journal.pone.0120644"
+ },
+ {
+  "id": "B02",
+  "verdict": "ok",
+  "say": "In a study of more than 1,350 people with final tests up to a year later, the best gap between two study sessions grew with the delay: about 20-40% of a one-week delay, falling to about 5-10% of a one-year delay.",
+  "caveat": "This was fact learning with one review session, so the percentages are a guide and not a law for every kind of learning.",
+  "cite": "Cepeda NJ, Vul E, Rohrer D, Wixted JT, Pashler H (2008). Spacing Effects in Learning: A Temporal Ridgeline of Optimal Retention. Psychological Science 19, 1095-1102.",
+  "url": "https://doi.org/10.1111/j.1467-9280.2008.02209.x",
+  "more": [
+   {
+    "cite": "Cepeda NJ, Pashler H, Vul E, Wixted JT, Rohrer D (2006). Distributed Practice in Verbal Recall Tasks: A Review and Quantitative Synthesis. Psychological Bulletin.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/"
+   }
+  ]
+ },
+ {
+  "id": "B03",
+  "verdict": "fixed",
+  "say": "One week after reading a text, students who had taken one recall test remembered 56% of it, against 42% for students who had read it again. In a second experiment, one reading plus three tests gave 61%, against 40% for four readings.",
+  "caveat": "After five minutes the order was reversed (81% for rereading, 75% for testing), so the benefit shows up only after a delay.",
+  "cite": "Roediger HL, Karpicke JD (2006). Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention. Psychological Science 17, 249-255.",
+  "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x"
+ },
+ {
+  "id": "B04",
+  "verdict": "contested",
+  "say": "In rats, recalling a fear memory made it fragile again: blocking protein synthesis in the amygdala just after recall led to memory loss on later tests (2000). In humans the evidence is mixed: a 2022 meta-analysis of propranolol studies found a moderate effect, but a large registered replication of a well-known behavioural study found none.",
+  "caveat": "Not a proven way to edit human memories; some rat drug studies have also failed to replicate.",
+  "cite": "Nader K, Schafe GE, LeDoux JE (2000). Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval. Nature 406, 722-726.",
+  "url": "https://doi.org/10.1038/35021052",
+  "more": [
+   {
+    "cite": "Chalkia A et al. (2020). No persistent attenuation of fear memories in humans: A registered replication of the reactivation-extinction effect. Cortex 129, 496-509.",
+    "url": "https://doi.org/10.1016/j.cortex.2020.04.017"
+   },
+   {
+    "cite": "Chalkia A, Van Oudenhove L, Beckers T (2020). Preventing the return of fear in humans using reconsolidation update mechanisms: A verification report of Schiller et al. (2010). Cortex 129, 510-525.",
+    "url": "https://doi.org/10.1016/j.cortex.2020.03.031"
+   },
+   {
+    "cite": "Pigeon S, Lonergan M, Rotondo O, Pitman RK, Brunet A (2022). Impairing memory reconsolidation with propranolol in healthy and clinical samples: a meta-analysis. Journal of Psychiatry and Neuroscience.",
+    "url": "https://doi.org/10.1503/jpn.210057"
+   },
+   {
+    "cite": "Schroyens N, Alfei JM, Schnell AE, Luyten L, Beckers T (2019). Limited replicability of drug-induced amnesia after contextual fear memory retrieval in rats. Neurobiology of Learning and Memory.",
+    "url": "https://doi.org/10.1016/j.nlm.2019.107105"
+   }
+  ]
+ },
+ {
+  "id": "B05",
+  "verdict": "ok",
+  "say": "Rats that had spent weeks learning a map of six flavour-place pairs could add two new pairs in a single trial. Removing the hippocampus 48 hours later left the new memories intact.",
+  "caveat": "This is rat evidence; such fast, schema-driven consolidation has not been definitively shown in humans.",
+  "cite": "Tse D, Langston RF, Kakeyama M, Bethus I, Spooner PA, Wood ER, Witter MP, Morris RGM (2007). Schemas and Memory Consolidation. Science 316, 76-82.",
+  "url": "https://doi.org/10.1126/science.1135935",
+  "more": [
+   {
+    "cite": "Squire LR (2007). Rapid consolidation. Science (commentary that states the 48-hour result).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2271071"
+   }
+  ]
+ },
+ {
+  "id": "B06",
+  "verdict": "ok",
+  "say": "In fruit flies, forgetting is partly an active process: blocking the protein Rac stretched an early memory from a few hours to more than a day. Researchers now argue that forgetting is useful because it helps animals stay flexible and generalise.",
+  "caveat": "The Rac evidence comes from flies and rodents, and the idea that forgetting is useful is a theoretical argument, not a measured fact about people.",
+  "cite": "Shuai Y, Lu B, Hu Y, Wang L, Sun K, Zhong Y (2010). Forgetting Is Regulated through Rac Activity in Drosophila. Cell 140, 579-589.",
+  "url": "https://doi.org/10.1016/j.cell.2009.12.044",
+  "more": [
+   {
+    "cite": "Davis RL, Zhong Y (2017). The Biology of Forgetting - A Perspective. Neuron 95, 490-503.",
+    "url": "https://doi.org/10.1016/j.neuron.2017.05.039"
+   },
+   {
+    "cite": "Richards BA, Frankland PW (2017). The Persistence and Transience of Memory. Neuron 94, 1071-1084.",
+    "url": "https://doi.org/10.1016/j.neuron.2017.04.037"
+   }
+  ]
+ },
+ {
+  "id": "B07",
+  "verdict": "fixed",
+  "say": "People forget less over a stretch of sleep than over the same time awake (Jenkins & Dallenbach, 1924). Pooling older studies, Underwood (1957) showed that recall of a list after 24 hours fell from roughly 75-80% in people with no earlier lists to roughly 20-25% in people who had already learned about 20 lists.",
+  "caveat": "The 1924 study had only two participants, and sleep also strengthens memory actively, so less interference is not the whole story; Underwood's curve combined different kinds of task.",
+  "cite": "Underwood BJ (1957). Interference and forgetting. Psychological Review 64, 49-60.",
+  "url": "https://doi.org/10.1037/h0044616",
+  "more": [
+   {
+    "cite": "Jenkins JG, Dallenbach KM (1924). Obliviscence during Sleep and Waking. American Journal of Psychology 35, 605.",
+    "url": "https://doi.org/10.2307/1414040"
+   },
+   {
+    "cite": "Secondary source for the .80 to .20 figures: article in Memory & Cognition (2010) on proactive interference.",
+    "url": "https://link.springer.com/article/10.3758/s13421-010-0017-4"
+   },
+   {
+    "cite": "Secondary source for about 75% with no earlier lists: Encyclopedia.com, Underwood, Benton (1915-1994).",
+    "url": "https://www.encyclopedia.com/psychology/encyclopedias-almanacs-transcripts-and-maps/underwood-benton-1915-1994"
+   }
+  ]
+ },
+ {
+  "id": "B08",
+  "verdict": "ok",
+  "say": "The brainless slime mould Physarum can link food through a maze by the shortest path, build networks about as efficient as Tokyo's rail system, slow down in advance of a regularly timed shock, get used to a harmless bitter substance and pass that on by fusing with another slime mould. It also stores the location of food in the widths of its tubes.",
+  "caveat": "These are simple forms of memory, and much of the work comes from a few laboratories; whether to call it learning is still debated.",
+  "cite": "Nakagaki T, Yamada H, Toth A (2000). Maze-solving by an amoeboid organism. Nature 407, 470.",
+  "url": "https://www.nature.com/articles/35035159",
+  "more": [
+   {
+    "cite": "Tero A et al. (2010). Rules for Biologically Inspired Adaptive Network Design. Science 327, 439-442.",
+    "url": "https://doi.org/10.1126/science.1177894"
+   },
+   {
+    "cite": "Saigusa T, Tero A, Nakagaki T, Kuramoto Y (2008). Amoebae Anticipate Periodic Events. Physical Review Letters 100, 018101.",
+    "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.100.018101/"
+   },
+   {
+    "cite": "Boisseau RP, Vogel D, Dussutour A (2016). Habituation in non-neural organisms: evidence from slime moulds. Proceedings of the Royal Society B 283, 20160446.",
+    "url": "https://doi.org/10.1098/rspb.2016.0446"
+   },
+   {
+    "cite": "Vogel D, Dussutour A (2016). Direct transfer of learned behaviour via cell fusion in non-neural organisms. Proceedings of the Royal Society B 283, 20162382.",
+    "url": "https://doi.org/10.1098/rspb.2016.2382"
+   },
+   {
+    "cite": "Kramar M, Alim K (2021). Encoding memory in tube diameter hierarchy of living flow network. PNAS 118, e2007815118.",
+    "url": "https://doi.org/10.1073/pnas.2007815118"
+   }
+  ]
+ },
+ {
+  "id": "B09",
+  "verdict": "ok",
+  "say": "When irritated again and again, the single-celled Stentor roeselii tends to escalate: it bends away, reverses the beating of its cilia, contracts, and finally lets go and swims off. A 2019 study confirmed this order statistically, supporting what Jennings described in 1906.",
+  "caveat": "Individual cells vary a lot and few show the full sequence; the authors treat it as decision-making, not as proof of learning.",
+  "cite": "Dexter JP, Prabakaran S, Gunawardena J (2019). A Complex Hierarchy of Avoidance Behaviors in a Single-Cell Eukaryote. Current Biology 29, 4323-4329.",
+  "url": "https://doi.org/10.1016/j.cub.2019.10.059",
+  "more": [
+   {
+    "cite": "Correction (2020), two table errors with no effect on the conclusions. Current Biology 30, 2205.",
+    "url": "https://doi.org/10.1016/j.cub.2020.05.036"
+   }
+  ]
+ },
+ {
+  "id": "B10",
+  "verdict": "ok",
+  "say": "Measles can erase part of the immune system's memory: in 77 unvaccinated children, the infection wiped out between 11% and 73% of their antibody repertoire, measured about two months later.",
+  "caveat": "The loss varied widely between children and antibodies returned after meeting the germs again; the MMR vaccine did not cause this loss.",
+  "cite": "Mina MJ et al. (2019). Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens. Science.",
+  "url": "https://doi.org/10.1126/science.aay6485"
+ },
+ {
+  "id": "B11",
+  "verdict": "ok",
+  "say": "The first flu strain a person meets shapes how their body answers later strains. Thomas Francis called this 'original antigenic sin' in 1960; today it is usually called immune imprinting. Memory B cells against the smallpox vaccine have been found more than 50 years after vaccination.",
+  "caveat": "Imprinting can help as well as hurt, and long-lived memory cells do not by themselves prove full protection.",
+  "cite": "Francis T (1960). On the Doctrine of Original Antigenic Sin. Proceedings of the American Philosophical Society 104, 572-578.",
+  "url": "",
+  "more": [
+   {
+    "cite": "Crotty S, Felgner P, Davies H, Glidewell J, Villarreal L, Ahmed R (2003). Cutting Edge: Long-Term B Cell Memory in Humans after Smallpox Vaccination. Journal of Immunology 171, 4969-4973.",
+    "url": "https://doi.org/10.4049/jimmunol.171.10.4969"
+   },
+   {
+    "cite": "Cobey S, Hensley SE (2017). Immune history and influenza virus susceptibility. Current Opinion in Virology.",
+    "url": "https://doi.org/10.1016/j.coviro.2016.12.004"
+   },
+   {
+    "cite": "Worobey M, Plotkin S, Hensley SE (2020). Influenza Vaccines Delivered in Early Childhood Could Turn Antigenic Sin into Antigenic Blessings. Cold Spring Harbor Perspectives in Medicine.",
+    "url": "https://doi.org/10.1101/cshperspect.a038471"
+   }
+  ]
+ },
+ {
+  "id": "B12",
+  "verdict": "fixed",
+  "say": "Only about 2-5% of developing T cells leave the thymus alive. Most of the others die because their receptor is of no use, and a minority are killed because they react too strongly to the body's own proteins, many of which the thymus displays with the help of a gene called AIRE.",
+  "caveat": "The percentages come mostly from mice; selection is not only an early-life event, and further tolerance is learned outside the thymus.",
+  "cite": "Palmer E (2003). Negative selection - clearing out the bad apples from the T-cell repertoire. Nature Reviews Immunology 3, 383-391.",
+  "url": "https://doi.org/10.1038/nri1085",
+  "more": [
+   {
+    "cite": "Klein L, Kyewski B, Allen PM, Hogquist KA (2014). Positive and negative selection of the T cell repertoire: what thymocytes see (and don't see). Nature Reviews Immunology 14, 377-391.",
+    "url": "https://doi.org/10.1038/nri3667"
+   },
+   {
+    "cite": "Anderson MS et al. (2002). Projection of an Immunological Self Shadow Within the Thymus by the Aire Protein. Science 298, 1395-1401.",
+    "url": "https://cbdm.hms.harvard.edu/assets/Publications/2002pub/AndersonScience%20II.pdf"
+   },
+   {
+    "cite": "BioNumbers 102647: percent of thymocytes that survive selection (about 2%).",
+    "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=102647"
+   }
+  ]
+ },
+ {
+  "id": "B13",
+  "verdict": "ok",
+  "say": "Bacteria can store a piece of a virus's DNA in their own genome and use it to recognise that virus later (shown in 2007). New pieces are normally added at one end, so the array is a rough timeline of past infections.",
+  "caveat": "Rough only: pieces are often deleted and are sometimes inserted out of order.",
+  "cite": "Barrangou R, Fremaux C, Deveau H, Richards M, Boyaval P, Moineau S, Romero DA, Horvath P (2007). CRISPR Provides Acquired Resistance Against Viruses in Prokaryotes. Science 315, 1709-1712.",
+  "url": "https://doi.org/10.1126/science.1138140",
+  "more": [
+   {
+    "cite": "Fehrenbach A, Mitrofanov A, Alkhnbashi OS, Backofen R, Baumdicker F (2024). SpacerPlacer: ancestral reconstruction of CRISPR arrays reveals the evolutionary dynamics of spacer deletions. Nucleic Acids Research.",
+    "url": "https://doi.org/10.1093/nar/gkae772"
+   }
+  ]
+ },
+ {
+  "id": "B14",
+  "verdict": "ok",
+  "say": "In the plant Arabidopsis, weeks of cold switch off the flowering brake FLC through Polycomb proteins and the chromatin mark H3K27me3, and it stays off when warmth returns. The mark is erased before the seed is finished, so every generation must experience winter again.",
+  "caveat": "This is the Arabidopsis mechanism; other plants, such as cereals, use different genes.",
+  "cite": "Berry S, Dean C (2015). Environmental perception and epigenetic memory: mechanistic insight through FLC. The Plant Journal.",
+  "url": "https://doi.org/10.1111/tpj.12869",
+  "more": [
+   {
+    "cite": "Crevillen P et al. (2014). Epigenetic reprogramming that prevents transgenerational inheritance of the vernalized state. Nature 515, 587-590.",
+    "url": "https://doi.org/10.1038/nature13722"
+   }
+  ]
+ },
+ {
+  "id": "B15",
+  "verdict": "fixed",
+  "say": "Mouse skin that had once been inflamed closed later wounds about 2.5 times faster, and healing was still faster 180 days after the inflammation; its stem cells kept some DNA regions open. Fat cells of formerly obese mice kept epigenetic marks of obesity and those mice regained weight faster, and human muscle kept some DNA-methylation changes after seven weeks without training.",
+  "caveat": "Skin is mouse evidence; in human fat only lasting gene-activity changes were shown, not epigenetic marks; the muscle study had just eight men, and it is unsettled whether such marks speed up regaining muscle.",
+  "cite": "Naik S et al. (2017). Inflammatory memory sensitizes skin epithelial stem cells to tissue damage. Nature 550, 475-480.",
+  "url": "https://www.nature.com/articles/nature24271",
+  "more": [
+   {
+    "cite": "Hinte LC et al. (2024). Adipose tissue retains an epigenetic memory of obesity after weight loss. Nature 636, 457-465.",
+    "url": "https://doi.org/10.1038/s41586-024-08165-7"
+   },
+   {
+    "cite": "Seaborne RA et al. (2018). Human Skeletal Muscle Possesses an Epigenetic Memory of Hypertrophy. Scientific Reports 8, 1898.",
+    "url": "https://doi.org/10.1038/s41598-018-20287-3"
+   },
+   {
+    "cite": "Cumming KT et al. (2024). Muscle memory in humans: evidence for myonuclear permanence and long-term transcriptional regulation after strength training. Journal of Physiology.",
+    "url": "https://doi.org/10.1113/jp285675"
+   }
+  ]
+ },
+ {
+  "id": "B16",
+  "verdict": "fixed",
+  "say": "Human cells in a dish were given a chemical signal either as four 3-minute pulses 10 minutes apart or as one 12-minute pulse. A day later the spaced pulses had left a clearly stronger response from a memory-related gene switch, in a nerve-tumour cell line and in kidney cells.",
+  "caveat": "The often-quoted 2.8-fold difference compares four pulses with one single 3-minute pulse, not with the 12-minute massed pulse; this is a reporter gene in cultured cells, not memory as we experience it.",
+  "cite": "Kukushkin NV, Carney RE, Tabassum T, Carew TJ (2024). The massed-spaced learning effect in non-neural human cells. Nature Communications 15.",
+  "url": "https://doi.org/10.1038/s41467-024-53922-x"
+ },
+ {
+  "id": "B17",
+  "verdict": "ok",
+  "say": "The spinal cord can learn on its own in a simple way: rats with a cut spinal cord learned to hold a leg up when lowering it brought a shock, while rats shocked regardless of leg position did not. Rats, monkeys and people can also be trained to make a spinal reflex stronger or weaker, which has improved walking after partial spinal injury.",
+  "caveat": "The leg learning is simple and seen in rats; the reflex training also depends on signals from the brain, and the human trials are small.",
+  "cite": "Grau JW, Barstow DG, Joynes RL (1998). Instrumental learning within the spinal cord: I. Behavioral properties. Behavioral Neuroscience 112, 1366-1386.",
+  "url": "https://doi.org/10.1037/0735-7044.112.6.1366",
+  "more": [
+   {
+    "cite": "Thompson AK, Pomerantz FR, Wolpaw JR (2013). Operant Conditioning of a Spinal Reflex Can Improve Locomotion after Spinal Cord Injury in Humans. Journal of Neuroscience 33, 2365-2375.",
+    "url": "https://doi.org/10.1523/jneurosci.3968-12.2013"
+   }
+  ]
+ },
+ {
+  "id": "B18",
+  "verdict": "contested",
+  "say": "Small nervous systems can learn: the sea slug Aplysia has roughly 20,000 neurons and the worm C. elegans 302. Box jellyfish, which have no central brain, learned to avoid obstacles by linking what they saw with bumps. In one 2013 study, trained flatworms that regrew their heads relearned faster than untrained ones.",
+  "caveat": "The flatworm result needed a short refresher session and we found no independent replication; similar claims from the 1950s and 60s are disputed.",
+  "cite": "Bielecki J, Dam Nielsen SK, Nachman G, Garm A (2023). Associative learning in the box jellyfish Tripedalia cystophora. Current Biology 33, 4150-4159.",
+  "url": "https://doi.org/10.1016/j.cub.2023.08.056",
+  "more": [
+   {
+    "cite": "Shomrat T, Levin M (2013). An automated training paradigm reveals long-term memory in planarians and its persistence through head regeneration. Journal of Experimental Biology.",
+    "url": "https://doi.org/10.1242/jeb.087809"
+   },
+   {
+    "cite": "Hawkins RD, Byrne JH (2015). Associative Learning in Invertebrates. Cold Spring Harbor Perspectives in Biology.",
+    "url": "https://doi.org/10.1101/cshperspect.a021709"
+   }
+  ]
+ },
+ {
+  "id": "B19",
+  "verdict": "fixed",
+  "say": "In a good year one Clark's nutcracker can bury an estimated 22,000-33,000 pine seeds in more than 7,000 places. In laboratory tests the birds still found their caches up to about 285 days later.",
+  "caveat": "The seed count is an estimate for years with many cones; in another test accuracy was high at 10 and 60 days but only modest at 150 and 250 days.",
+  "cite": "Vander Wall SB, Balda RP (1977). Coadaptations of the Clark's Nutcracker and the Pinon Pine for Efficient Seed Harvest and Dispersal. Ecological Monographs 47, 89-111.",
+  "url": "https://doi.org/10.2307/1942225",
+  "more": [
+   {
+    "cite": "Balda RP, Kamil AC (1992). Long-term spatial memory in Clark's nutcracker, Nucifraga columbiana. Animal Behaviour 44, 761-769.",
+    "url": "https://doi.org/10.1016/s0003-3472(05)80302-1"
+   },
+   {
+    "cite": "Balda RP, Kamil AC. Linking Life Zones, Life History Traits, Ecology, and Spatial Cognition (review with both figures).",
+    "url": "https://pigeon.psy.tufts.edu/asc/Balda/Default.htm"
+   }
+  ]
+ },
+ {
+  "id": "B20",
+  "verdict": "ok",
+  "say": "People remember words better when they have judged whether the words describe themselves. This was shown in 1977 and confirmed by a 1997 meta-analysis.",
+  "caveat": "The advantage shrinks when the comparison is thinking about another person, or any task that also makes you organise and elaborate the material.",
+  "cite": "Rogers TB, Kuiper NA, Kirker WS (1977). Self-reference and the encoding of personal information. Journal of Personality and Social Psychology 35, 677-688.",
+  "url": "https://doi.org/10.1037/0022-3514.35.9.677",
+  "more": [
+   {
+    "cite": "Symons CS, Johnson BT (1997). The self-reference effect in memory: A meta-analysis. Psychological Bulletin 121, 371-394.",
+    "url": "https://doi.org/10.1037/0033-2909.121.3.371"
+   }
+  ]
+ },
+ {
+  "id": "B21",
+  "verdict": "contested",
+  "say": "After a motorcycle accident, Kent Cochrane (patient K.C.) could not recall a single event from his life. Yet his ratings of his own character agreed with his mother's and matched the person he had become after the accident, not the one he was before.",
+  "caveat": "This is one case: in a later study of seven people with severe amnesia, their self-image seemed stuck in the time before the injury.",
+  "cite": "Tulving E (1993). Self-knowledge of an amnesic individual is represented abstractly. In: Srull TK, Wyer RS (eds), Advances in Social Cognition, Vol. 5, 147-156. Erlbaum.",
+  "url": "",
+  "more": [
+   {
+    "cite": "Rosenbaum RS et al. (2005). The case of K.C.: contributions of a memory-impaired person to memory theory. Neuropsychologia 43, 989-1021.",
+    "url": "https://doi.org/10.1016/j.neuropsychologia.2004.10.007"
+   },
+   {
+    "cite": "Klein SB et al. (2004). Chapter that reports K.C.'s ratings fitted his personality after the accident.",
+    "url": "https://cep.ucsb.edu/wp-content/uploads/2023/05/JRlearningselfothers2004.pdf"
+   },
+   {
+    "cite": "Garland MM, Vaidya JG, Tranel D, Watson D, Feinstein JS (2021). Who Are You? The Study of Personality in Patients With Anterograde Amnesia. Psychological Science.",
+    "url": "https://doi.org/10.1177/09567976211007463"
+   }
+  ]
+ },
+ {
+  "id": "B22",
+  "verdict": "ok",
+  "say": "A brain infection in 1985 left the musician Clive Wearing with one of the most severe amnesias described; for years he said many times a day that he had just woken up. He could still read music, play and conduct, and he kept greeting his wife with love.",
+  "caveat": "His musical skill was tested by researchers; his love for his wife is known from her memoir and from journalists, not from experiments.",
+  "cite": "Wilson BA, Baddeley AD, Kapur N (1995). Dense amnesia in a professional musician following herpes simplex virus encephalitis. Journal of Clinical and Experimental Neuropsychology 17, 668-681.",
+  "url": "https://doi.org/10.1080/01688639508405157",
+  "more": [
+   {
+    "cite": "Wilson BA, Kopelman M, Kapur N (2008). Prominent and persistent loss of past awareness in amnesia: Delusion, impaired consciousness or coping strategy? Neuropsychological Rehabilitation 18, 527-540.",
+    "url": "https://doi.org/10.1080/09602010802141889"
+   },
+   {
+    "cite": "Sacks O (2007). The Abyss. The New Yorker.",
+    "url": "https://cse.buffalo.edu/~rapaport/575/F08/sacks07-nykr.pdf"
+   }
+  ]
+ },
+ {
+  "id": "B23",
+  "verdict": "ok",
+  "say": "Nerve cells can turn all their connections up or down together to keep their activity in a workable range (shown in 1998). W. Ross Ashby's homeostat, a machine finished in 1948 and explained in his 1952 book Design for a Brain, kept itself stable by trying new settings until one worked.",
+  "caveat": "The 1998 result comes from rat neurons in a dish; later recordings in living animals show activity returning to a set level, but how much is due to scaling is less certain.",
+  "cite": "Turrigiano GG, Leslie KR, Desai NS, Rutherford LC, Nelson SB (1998). Activity-dependent scaling of quantal amplitude in neocortical neurons. Nature 391, 892-896.",
+  "url": "https://doi.org/10.1038/36103",
+  "more": [
+   {
+    "cite": "Ashby WR (1952; reprinted 1954). Design for a Brain.",
+    "url": "https://doi.org/10.5962/bhl.title.6969"
+   },
+   {
+    "cite": "Homeostat (completion date 16 March 1948, citing Ashby's journal). Wikipedia.",
+    "url": "https://en.wikipedia.org/wiki/Homeostat"
+   },
+   {
+    "cite": "Hengen KB et al. (2013). Firing rate homeostasis in visual cortex of freely behaving rodents. Neuron.",
+    "url": "https://doi.org/10.1016/j.neuron.2013.08.038"
+   }
+  ]
+ },
+ {
+  "id": "B24",
+  "verdict": "ok",
+  "say": "If brains only wanted to avoid surprise, why do we not sit in a dark, quiet room? Friston, Thornton and Clark discussed this in 2012; their reply is that creatures like us expect to move, eat and explore, so an endless dark room would itself be surprising.",
+  "caveat": "This is a theoretical answer, and critics such as Sun and Firestone (2020) say it does not really solve the problem.",
+  "cite": "Friston K, Thornton C, Clark A (2012). Free-Energy Minimization and the Dark-Room Problem. Frontiers in Psychology 3, 130.",
+  "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2012.00130/full",
+  "more": [
+   {
+    "cite": "Sun Z, Firestone C (2020). The Dark Room Problem. Trends in Cognitive Sciences 24, 346-348.",
+    "url": "https://doi.org/10.1016/j.tics.2020.02.006"
+   }
+  ]
+ },
+ {
+  "id": "B25",
+  "verdict": "contested",
+  "say": "Cleaner wrasse, a small reef fish, scrape at a mark on their throat after seeing it in a mirror, and in a 2023 study they treated a photo of their own face differently from photos of strangers. The researchers take this as recognising themselves.",
+  "caveat": "Critics such as Frans de Waal argue the fish do not clearly pass and that the mirror test is a poor yes-or-no measure of self-awareness; most of the evidence comes from one group.",
+  "cite": "Kohda M et al. (2019). If a fish can pass the mark test, what are the implications for consciousness and self-awareness testing in animals? PLOS Biology 17, e3000021.",
+  "url": "https://doi.org/10.1371/journal.pbio.3000021",
+  "more": [
+   {
+    "cite": "Kohda M et al. (2022). Further evidence for the capacity of mirror self-recognition in cleaner fish and the significance of ecologically relevant marks. PLOS Biology 20, e3001529.",
+    "url": "https://doi.org/10.1371/journal.pbio.3001529"
+   },
+   {
+    "cite": "Kohda M et al. (2023). Cleaner fish recognize self in a mirror via self-face recognition like humans. PNAS 120, e2208420120.",
+    "url": "https://doi.org/10.1073/pnas.2208420120"
+   },
+   {
+    "cite": "de Waal FBM (2019). Fish, mirrors, and a gradualist perspective on self-awareness. PLOS Biology 17, e3000112.",
+    "url": "https://doi.org/10.1371/journal.pbio.3000112"
+   }
+  ]
+ },
+ {
+  "id": "B26",
+  "verdict": "ok",
+  "say": "Neural networks tend to overwrite old skills when they learn new ones. Known remedies and tools include protecting important weights (elastic weight consolidation, 2017), replaying old examples (experience replay), training a small add-on instead of the whole model (LoRA, 2021) and editing thousands of facts directly in the weights (MEMIT, 2022).",
+  "caveat": "None of these solves lifelong learning: weight protection fails when the network must tell apart classes learned at different times, and repeated fact edits gradually damage other knowledge.",
+  "cite": "Kirkpatrick J et al. (2017). Overcoming catastrophic forgetting in neural networks. PNAS 114, 3521-3526.",
+  "url": "https://doi.org/10.1073/pnas.1611835114",
+  "more": [
+   {
+    "cite": "Rolnick D, Ahuja A, Schwarz J, Lillicrap TP, Wayne G (2019). Experience Replay for Continual Learning. NeurIPS 32.",
+    "url": "https://papers.nips.cc/paper/8327-experience-replay-for-continual-learning"
+   },
+   {
+    "cite": "Hu EJ et al. (2021). LoRA: Low-Rank Adaptation of Large Language Models. arXiv 2106.09685.",
+    "url": "https://arxiv.org/abs/2106.09685"
+   },
+   {
+    "cite": "Meng K et al. (2022). Mass-Editing Memory in a Transformer (MEMIT). arXiv 2210.07229; ICLR 2023.",
+    "url": "https://arxiv.org/pdf/2210.07229"
+   },
+   {
+    "cite": "Model Editing at Scale leads to Gradual and Catastrophic Forgetting (2024). arXiv 2401.07453.",
+    "url": "https://arxiv.org/pdf/2401.07453"
+   },
+   {
+    "cite": "van de Ven GM, Tuytelaars T, Tolias AS (2022). Three types of incremental learning. Nature Machine Intelligence.",
+    "url": "https://doi.org/10.1038/s42256-022-00568-3"
+   }
+  ]
+ },
+ {
+  "id": "B27",
+  "verdict": "contested",
+  "say": "Whether adult humans grow new neurons in the hippocampus is still debated: a 2018 study found none it could detect, others found them into old age, and a 2025 study found dividing precursor cells in adults, with large differences between people.",
+  "caveat": "Even if the cells exist, how many there are and whether they matter for human memory is unknown; most functional evidence comes from mice and rats.",
+  "cite": "Dumitru I et al. (2025). Identification of proliferating neural progenitors in the adult human hippocampus. Science 389, 58-63.",
+  "url": "https://doi.org/10.1126/science.adu9575",
+  "more": [
+   {
+    "cite": "Sorrells SF et al. (2018). Human hippocampal neurogenesis drops sharply in children to undetectable levels in adults. Nature.",
+    "url": ""
+   },
+   {
+    "cite": "Boldrini M et al. (2018). Human Hippocampal Neurogenesis Persists throughout Aging. Cell Stem Cell.",
+    "url": "https://doi.org/10.1016/j.stem.2018.03.015"
+   },
+   {
+    "cite": "Kempermann G et al. (2018). Human Adult Neurogenesis: Evidence and Remaining Questions. Cell Stem Cell.",
+    "url": "https://doi.org/10.1016/j.stem.2018.04.004"
+   }
+  ]
+ },
+ {
+  "id": "B28",
+  "verdict": "fixed",
+  "say": "Adult zebra finches learn one song when young but must keep hearing themselves to hold on to it: 16 weeks after being deafened they reproduced only 36% of their syllables accurately, against over 90% in hearing birds. While they sing, dopamine neurons signal whether each note came out worse or better than expected.",
+  "caveat": "Zebra finches learn new songs only when young, so call this lifelong upkeep and not lifelong learning; canaries are the usual example of birds that change their song as adults, and the stored 'reference' is inferred, not directly seen.",
+  "cite": "Nordeen KW, Nordeen EJ (1992). Auditory feedback is necessary for the maintenance of stereotyped song in adult zebra finches. Behavioral and Neural Biology 57, 58-66.",
+  "url": "https://doi.org/10.1016/0163-1047(92)90757-u",
+  "more": [
+   {
+    "cite": "Gadagkar V, Puzerey PA, Chen R, Baird-Daniel E, Farhang AR, Goldberg JH (2016). Dopamine neurons encode performance error in singing birds. Science 354, 1278-1282.",
+    "url": "https://doi.org/10.1126/science.aah6837"
+   },
+   {
+    "cite": "Tumer EC, Brainard MS (2007). Performance variability enables adaptive plasticity of 'crystallized' adult birdsong. Nature 450, 1240-1244 (Bengalese finches).",
+    "url": "https://doi.org/10.1038/nature06390"
+   }
+  ]
+ }
+]
